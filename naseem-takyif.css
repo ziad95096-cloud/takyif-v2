@@ -362,3 +362,314 @@ body[data-open="yes"] .head-status {
   font-size: 0.72rem;
   color: #7b877f;
 }
+
+/* ---------- شريط الأرقام ---------- */
+
+.figures {
+  background: var(--teal);
+  color: var(--paper);
+  padding-block: 26px;
+}
+
+.figures-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.figure {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-inline-start: 20px;
+  border-inline-start: 1px solid rgba(244, 239, 228, 0.22);
+}
+
+.figure:first-child {
+  padding-inline-start: 0;
+  border-inline-start: 0;
+}
+
+.figure b {
+  font-size: 1.32rem;
+  letter-spacing: -0.01em;
+}
+
+.figure span {
+  font-size: 0.82rem;
+  color: rgba(244, 239, 228, 0.76);
+}
+
+/* ---------- عناوين الأقسام ---------- */
+
+.sec-head {
+  margin-bottom: 34px;
+  max-width: 62ch;
+}
+
+.sec-head h2 {
+  font-size: clamp(1.5rem, 2.6vw, 2.05rem);
+}
+
+.sec-lede {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+/* ---------- الخدمات ---------- */
+
+.services {
+  padding-block: 72px 56px;
+}
+
+.svc-list {
+  border-top: 1px solid var(--line);
+}
+
+.svc a {
+  display: grid;
+  grid-template-columns: 1.1fr 1.5fr 110px 92px;
+  align-items: baseline;
+  gap: 4px 24px;
+  padding-block: 20px;
+  border-bottom: 1px solid var(--line-soft);
+  transition: background 0.15s ease, padding 0.15s ease;
+}
+
+.svc a:hover {
+  background: rgba(14, 74, 68, 0.04);
+  padding-inline: 12px;
+}
+
+.svc-name {
+  font-weight: 600;
+  font-size: 1.04rem;
+}
+
+.svc-desc {
+  color: var(--muted);
+  font-size: 0.93rem;
+  line-height: 1.7;
+}
+
+.svc-price {
+  font-size: 1rem;
+  white-space: nowrap;
+}
+
+.svc-price b {
+  font-size: 1.12rem;
+}
+
+.svc-go {
+  font-size: 0.82rem;
+  color: var(--clay);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.svc a:hover .svc-go,
+.svc a:focus-visible .svc-go {
+  opacity: 1;
+}
+
+.brands-line {
+  margin-top: 18px;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+/* ---------- الباكدجات ---------- */
+
+.packages {
+  background: var(--paper-2);
+  padding-block: 68px;
+  border-block: 1px solid var(--line);
+}
+
+.pack-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  align-items: stretch;
+}
+
+.pack {
+  display: flex;
+  flex-direction: column;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 26px 22px;
+}
+
+.pack h3 {
+  font-size: 1.18rem;
+}
+
+.pack-for {
+  margin-top: 4px;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.pack-price {
+  margin-top: 18px;
+  font-size: 1rem;
+  color: var(--ink);
+}
+
+.pack-price b {
+  font-size: 2rem;
+  letter-spacing: -0.02em;
+}
+
+.pack-price s {
+  color: #8a958d;
+  font-size: 0.9rem;
+  margin-inline-start: 6px;
+}
+
+.pack-per {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.pack ul {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--line-soft);
+  display: grid;
+  gap: 9px;
+}
+
+.pack li {
+  position: relative;
+  padding-inline-start: 16px;
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.pack li::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0.72em;
+  width: 5px;
+  height: 5px;
+  background: var(--clay);
+  opacity: 0.75;
+}
+
+.pack-btn {
+  margin-top: auto;
+  padding-top: 22px;
+}
+
+.pack-btn {
+  display: block;
+  text-align: center;
+  padding: 11px 16px;
+  margin-top: 22px;
+  border: 1px solid var(--ink);
+  border-radius: 3px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.pack-btn:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+/* الباقة اللي بنرشحها: نفس الكارت بس بلون مختلف، مش إطار ملوّن */
+.pack-lead {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: var(--paper);
+}
+
+.pack-lead .pack-for,
+.pack-lead .pack-per {
+  color: rgba(244, 239, 228, 0.72);
+}
+
+.pack-lead ul {
+  border-top-color: rgba(244, 239, 228, 0.24);
+}
+
+.pack-lead li::before {
+  background: #e4a684;
+}
+
+.pack-tag {
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  color: #e4a684;
+  margin-bottom: 8px;
+}
+
+.pack-btn-lead {
+  border-color: var(--paper);
+  color: var(--paper);
+}
+
+.pack-btn-lead:hover {
+  background: var(--paper);
+  color: var(--teal);
+}
+
+.pack-fine {
+  margin-top: 26px;
+  font-size: 0.82rem;
+  color: var(--muted);
+  max-width: 70ch;
+}
+
+/* ---------- بنشتغل مع مين ---------- */
+
+.segments {
+  padding-block: 72px;
+}
+
+.seg-list {
+  border-top: 1px solid var(--line);
+}
+
+.seg {
+  display: grid;
+  grid-template-columns: 70px 1fr 1.4fr;
+  gap: 6px 24px;
+  padding-block: 26px;
+  border-bottom: 1px solid var(--line-soft);
+  transition: background 0.15s ease;
+}
+
+.seg:hover {
+  background: rgba(193, 80, 46, 0.04);
+}
+
+.seg-num {
+  font-size: 0.9rem;
+  color: var(--clay);
+}
+
+.seg h3 {
+  font-size: 1.14rem;
+}
+
+.seg p {
+  font-size: 0.95rem;
+  color: #3d4b47;
+  line-height: 1.75;
+}
+
+.seg-meta {
+  grid-column: 2 / -1;
+  font-size: 0.82rem !important;
+  color: var(--muted) !important;
+  padding-top: 8px;
+}
