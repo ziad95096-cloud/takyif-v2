@@ -1078,3 +1078,194 @@ body[data-open="yes"] .head-status {
     transform: none;
   }
 }
+
+/* ---------- صفحات الخدمة ---------- */
+
+.svc-crumb {
+  padding-block: 18px 0;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+.svc-crumb a {
+  border-bottom: 1px solid var(--line);
+}
+
+.svc-hero {
+  display: grid;
+  grid-template-columns: 1.5fr 0.7fr;
+  gap: 44px;
+  align-items: start;
+  padding-block: 24px 40px;
+  border-bottom: 1px solid var(--line);
+}
+
+.svc-hero h1 {
+  font-size: clamp(1.9rem, 3.4vw, 2.6rem);
+  margin-bottom: 14px;
+}
+
+.svc-facts {
+  margin-top: 16px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.82rem;
+  color: var(--clay);
+}
+
+/* كارت السعر بيلزق مع السكرول، عشان الزرار يفضل في الشاشة */
+.side-card {
+  position: sticky;
+  top: 24px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px;
+}
+
+.side-price {
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.side-price b {
+  font-size: 1.9rem;
+  color: var(--ink);
+}
+
+.side-note {
+  margin-top: 8px;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+.side-card .btn {
+  display: block;
+  text-align: center;
+  margin-top: 16px;
+}
+
+.side-call {
+  display: block;
+  width: fit-content;
+  margin: 12px auto 0;
+  font-size: 0.84rem;
+  border-bottom: 1px dashed var(--line);
+}
+
+.svc-body {
+  max-width: 860px;
+  padding-block: 40px 64px;
+}
+
+.svc-body h2 {
+  font-size: 1.24rem;
+  margin-top: 40px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.svc-body h2:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.svc-body > p {
+  margin-top: 10px;
+  color: #3d4b47;
+  font-size: 0.97rem;
+  max-width: 66ch;
+}
+
+.check-list {
+  margin-top: 14px;
+  display: grid;
+  gap: 10px;
+}
+
+.check-list li {
+  position: relative;
+  padding-inline-start: 22px;
+  font-size: 0.96rem;
+}
+
+.check-list li::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0.85em;
+  width: 10px;
+  height: 1px;
+  background: var(--clay);
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin-top: 6px;
+}
+
+.price-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.price-table th {
+  text-align: start;
+  font-weight: 500;
+  font-size: 0.8rem;
+  color: var(--muted);
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+.price-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.price-table td:last-child {
+  text-align: end;
+  font-family: "IBM Plex Mono", monospace;
+  white-space: nowrap;
+}
+
+.svc-body .faq-list {
+  margin-top: 14px;
+}
+
+/* الحاجات الناقصة مكتوبة على الصفحة نفسها، مش مستخبية */
+.todo-note {
+  margin-top: 34px;
+  padding: 14px 16px;
+  border: 1px dashed var(--line);
+  background: rgba(255, 253, 248, 0.6);
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+.svc-next {
+  margin-top: 40px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+}
+
+.svc-next a {
+  border-bottom: 1px solid var(--line);
+}
+
+@media (max-width: 900px) {
+  .svc-hero {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .side-card {
+    position: static;
+    max-width: 420px;
+  }
+}
