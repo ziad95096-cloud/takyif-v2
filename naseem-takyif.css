@@ -1021,10 +1021,13 @@ body[data-open="yes"] .head-status {
     font-size: 0.9rem;
   }
 
+  /* اللينكات بتلف على سطرين بدل سكرول أفقي، عشان مفيش حاجة تتقطع */
   .nav-row {
-    gap: 16px;
+    flex-wrap: wrap;
+    overflow: visible;
+    gap: 8px 18px;
     font-size: 0.86rem;
-    padding-block: 9px;
+    padding-block: 10px;
   }
 
   .nav-cta {
