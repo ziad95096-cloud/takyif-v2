@@ -673,3 +673,408 @@ body[data-open="yes"] .head-status {
   color: var(--muted) !important;
   padding-top: 8px;
 }
+
+/* ---------- خطوات الشغل ---------- */
+
+.steps {
+  background: var(--paper);
+  padding-block: 68px;
+  border-top: 1px solid var(--line);
+}
+
+.steps-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.steps-list li {
+  border-top: 2px solid var(--ink);
+  padding-top: 16px;
+}
+
+.step-num {
+  font-size: 0.86rem;
+  color: var(--clay);
+  margin-bottom: 10px;
+}
+
+.steps-list h3 {
+  font-size: 1.08rem;
+  margin-bottom: 8px;
+}
+
+.steps-list p:last-child {
+  font-size: 0.94rem;
+  color: var(--muted);
+}
+
+/* ---------- كلام العملاء ---------- */
+
+.quotes {
+  background: var(--paper-2);
+  padding-block: 68px;
+  border-block: 1px solid var(--line);
+}
+
+.quote-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+.quote {
+  margin: 0;
+  border-inline-start: 2px solid var(--clay);
+  padding-inline-start: 20px;
+}
+
+.quote blockquote {
+  margin: 0;
+  font-size: 1.04rem;
+  line-height: 1.9;
+}
+
+.quote figcaption {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  font-size: 0.84rem;
+}
+
+.quote figcaption b {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 600;
+}
+
+.quote figcaption span {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+/* ---------- الأسئلة ---------- */
+
+.faq {
+  padding-block: 72px;
+}
+
+.faq-wrap {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.faq-head {
+  margin-bottom: 0;
+  position: sticky;
+  top: 24px;
+}
+
+.faq-list {
+  border-top: 1px solid var(--line);
+}
+
+.faq-list details {
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.faq-list summary {
+  cursor: pointer;
+  padding-block: 17px;
+  font-weight: 500;
+  font-size: 1rem;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+/* علامة + بتتحول لـ −، بدل أيقونة سهم */
+.faq-list summary::after {
+  content: "+";
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 1.1rem;
+  color: var(--clay);
+  flex: none;
+}
+
+.faq-list details[open] summary {
+  color: var(--teal);
+}
+
+.faq-list details[open] summary::after {
+  content: "−";
+}
+
+.faq-list details p {
+  padding-bottom: 18px;
+  font-size: 0.94rem;
+  color: var(--muted);
+  max-width: 58ch;
+}
+
+/* ---------- آخر دعوة ---------- */
+
+.cta {
+  background: var(--teal);
+  color: var(--paper);
+  padding-block: 46px;
+}
+
+.cta-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.cta h2 {
+  font-size: clamp(1.3rem, 2.2vw, 1.7rem);
+}
+
+.cta p {
+  margin-top: 8px;
+  color: rgba(244, 239, 228, 0.78);
+  font-size: 0.94rem;
+  max-width: 52ch;
+}
+
+.btn-ghost {
+  border: 1px solid var(--paper);
+  color: var(--paper);
+  white-space: nowrap;
+}
+
+.btn-ghost:hover {
+  background: var(--paper);
+  color: var(--teal);
+}
+
+/* ---------- الفوتر ---------- */
+
+.site-foot {
+  background: var(--ink);
+  color: var(--paper);
+  padding-block: 46px 22px;
+}
+
+.foot-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr 1fr 0.9fr;
+  gap: 32px;
+}
+
+.foot-brand .brand-name {
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+}
+
+.foot-desc {
+  font-size: 0.88rem;
+  color: rgba(244, 239, 228, 0.66);
+  max-width: 34ch;
+}
+
+.foot-col h3 {
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  color: rgba(244, 239, 228, 0.55);
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.foot-col a,
+.foot-col p {
+  display: block;
+  font-size: 0.88rem;
+  color: rgba(244, 239, 228, 0.84);
+  line-height: 2;
+}
+
+.foot-col a:hover {
+  color: var(--paper);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.foot-fine {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 38px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(244, 239, 228, 0.14);
+  font-size: 0.76rem;
+  color: rgba(244, 239, 228, 0.6);
+}
+
+/* ---------- شريط الموبايل ---------- */
+
+.thumb-bar {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    padding-block: 44px 40px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+
+  .slip {
+    transform: none;
+    max-width: 420px;
+  }
+
+  .figures-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .figure:nth-child(3) {
+    padding-inline-start: 0;
+    border-inline-start: 0;
+  }
+
+  .pack-grid,
+  .steps-list,
+  .quote-list {
+    grid-template-columns: 1fr;
+  }
+
+  .seg {
+    grid-template-columns: 44px 1fr;
+  }
+
+  .seg p {
+    grid-column: 2 / -1;
+  }
+
+  .faq-wrap {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .faq-head {
+    position: static;
+  }
+
+  .foot-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 26px;
+  }
+
+  .cta-inner {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 680px) {
+  body {
+    font-size: 16px;
+    padding-bottom: 74px;
+  }
+
+  .wrap {
+    padding-inline: 18px;
+  }
+
+  .head-row {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .head-status {
+    margin-inline-start: 0;
+    order: 3;
+    width: 100%;
+    font-size: 0.8rem;
+  }
+
+  .head-call {
+    margin-inline-start: auto;
+  }
+
+  .nav-row {
+    gap: 18px;
+    font-size: 0.88rem;
+  }
+
+  .svc a {
+    grid-template-columns: 1fr auto;
+    gap: 6px 14px;
+  }
+
+  .svc-desc {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .svc-go {
+    display: none;
+  }
+
+  .foot-fine {
+    flex-direction: column;
+  }
+
+  /* أزرار الموبايل: الاتصال والواتساب على طول في المتناول */
+  .thumb-bar {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 10px;
+    position: fixed;
+    inset-inline: 0;
+    bottom: 0;
+    padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+    background: var(--card);
+    border-top: 1px solid var(--line);
+    z-index: 40;
+  }
+
+  .thumb-bar a {
+    text-align: center;
+    padding: 12px 10px;
+    border-radius: 3px;
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+
+  .thumb-call {
+    border: 1px solid var(--ink);
+  }
+
+  .thumb-wa {
+    background: var(--teal);
+    color: var(--paper);
+  }
+}
+
+/* احترام إعداد تقليل الحركة */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .btn-main:hover {
+    transform: none;
+  }
+}
