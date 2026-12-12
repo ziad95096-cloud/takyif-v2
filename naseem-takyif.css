@@ -42,12 +42,10 @@ body {
 b,
 .pack-price,
 .svc-price,
-.figure b,
 .slip-list b,
 .step-num,
 .seg-num,
 .head-call,
-.brand-note,
 .eyebrow,
 .slip-stamp {
   font-family: "IBM Plex Mono", "Courier New", monospace;
@@ -133,13 +131,6 @@ svg {
 .brand-name {
   font-size: 1.06rem;
   font-weight: 700;
-}
-
-.brand-note {
-  font-size: 0.72rem;
-  color: var(--muted);
-  border-inline-start: 1px solid var(--line);
-  padding-inline-start: 10px;
 }
 
 .head-status {
@@ -364,41 +355,6 @@ body[data-open="yes"] .head-status {
 }
 
 /* ---------- شريط الأرقام ---------- */
-
-.figures {
-  background: var(--teal);
-  color: var(--paper);
-  padding-block: 26px;
-}
-
-.figures-row {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 24px;
-}
-
-.figure {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  padding-inline-start: 20px;
-  border-inline-start: 1px solid rgba(244, 239, 228, 0.22);
-}
-
-.figure:first-child {
-  padding-inline-start: 0;
-  border-inline-start: 0;
-}
-
-.figure b {
-  font-size: 1.32rem;
-  letter-spacing: -0.01em;
-}
-
-.figure span {
-  font-size: 0.82rem;
-  color: rgba(244, 239, 228, 0.76);
-}
 
 /* ---------- عناوين الأقسام ---------- */
 
@@ -958,16 +914,6 @@ body[data-open="yes"] .head-status {
     max-width: 420px;
   }
 
-  .figures-row {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 18px;
-  }
-
-  .figure:nth-child(3) {
-    padding-inline-start: 0;
-    border-inline-start: 0;
-  }
-
   .pack-grid,
   .steps-list,
   .quote-list {
@@ -1016,12 +962,8 @@ body[data-open="yes"] .head-status {
     gap: 8px;
   }
 
-  /* على الموبايل المساحة ضيقة: نشيل "من 2014" وزرار الواتساب من الشريط،
-     والزرار موجود أصلاً في الشريط السفلي */
-  .brand-note {
-    display: none;
-  }
-
+  /* على الموبايل المساحة ضيقة: بنشيل سطر الحالة الطويل وزرار التواصل من
+     الشريط، والزرار موجود أصلاً في الشريط السفلي */
   .brand-name {
     font-size: 1rem;
   }
