@@ -926,6 +926,23 @@ body[data-open="yes"] .head-status {
   display: none;
 }
 
+/* ---------- شريط النموذج ---------- */
+
+/* في التدفق العادي مش fixed: بيدفع الصفحة لتحت لوحده، وبيثبت فوق وقت
+   السكرول عشان ما يختفيش وسط المحتوى. z-index أعلى من شريط الموبايل. */
+.namozag-bar {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  padding: 9px 16px;
+  background: var(--ink);
+  color: var(--paper);
+  border-bottom: 1px solid rgba(244, 239, 228, 0.18);
+  text-align: center;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
 @media (max-width: 900px) {
   .hero {
     padding-block: 44px 40px;
@@ -1055,7 +1072,7 @@ body[data-open="yes"] .head-status {
   /* أزرار الموبايل: الاتصال والواتساب على طول في المتناول */
   .thumb-bar {
     display: grid;
-    grid-template-columns: 0.8fr 1.2fr;
+    grid-template-columns: 1fr;
     gap: 10px;
     position: fixed;
     inset-inline: 0;
@@ -1292,3 +1309,4 @@ body[data-open="yes"] .head-status {
     max-width: 420px;
   }
 }
+
